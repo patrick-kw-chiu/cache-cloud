@@ -1,7 +1,7 @@
 <p align="center">
   <img src="https://github.com/patrick-kw-chiu/cache-cloud/blob/main/assets/cash-cow-200px.png?raw=true" alt="Cache Cloud | Generated with Stable Diffusion">
   <h6 align="center">
-    Icon generated with <a href="https://stablediffusionweb.com/">Stable Diffusion</a>
+    Icon generated with <a href="https://yeri.ai/">Stable Diffusion</a>
   </h6>
 </p>
 
